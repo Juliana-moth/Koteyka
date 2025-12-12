@@ -1,0 +1,393 @@
+body.dark-theme {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* 1. НАВИГАЦИЯ - белый становится черным, черный становится белым */
+body.dark-theme .navbar {
+    background-color: #000000;
+    color: #ffffff;
+    box-shadow: 0 2px 4px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .site-title {
+    color: #ffffff;
+}
+
+body.dark-theme .nav-link {
+    color: #ffffff;
+}
+
+body.dark-theme .nav-link:hover {
+    color: #ff8c00;
+}
+
+body.dark-theme .nav-button {
+    background-color: #28a745;
+    color: #ffffff;
+}
+
+/* 2. РАЗДЕЛ "О НАС" */
+body.dark-theme .about-section {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+body.dark-theme .about-title,
+body.dark-theme .colored-text,
+body.dark-theme .about-intro,
+body.dark-theme .about-details p,
+body.dark-theme .about-details li {
+    color: #ffffff;
+}
+
+body.dark-theme .stat-item {
+    background-color: #333333;
+    color: #ffffff;
+    border: 1px solid #555555;
+}
+
+/* 3. ФИЛЬТРАЦИЯ */
+body.dark-theme .filters-container {
+    background-color: #000000;
+    color: #ffffff;
+    border: 1px solid #333333;
+}
+
+body.dark-theme .search-container label,
+body.dark-theme .filter-group label {
+    color: #ffffff;
+}
+
+body.dark-theme .search-input,
+body.dark-theme .filter-select {
+    background-color: #333333;
+    color: #ffffff;
+    border: 1px solid #555555;
+}
+
+body.dark-theme .search-btn {
+    background-color: #28a745;
+    color: #ffffff;
+}
+
+body.dark-theme .reset-btn {
+    background-color: #666666;
+    color: #ffffff;
+}
+
+/* 4. КАРТОЧКИ ПИТОМЦЕВ */
+body.dark-theme .pet-card {
+    background-color: #000000;
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .pet-name {
+    color: #ffffff;
+}
+
+body.dark-theme .pet-description {
+    color: #cccccc;
+}
+
+body.dark-theme .pet-detail {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+body.dark-theme .pet-button {
+    background-color: #ff8c00;
+    color: #ffffff;
+}
+
+/* 5. КАРТОЧКИ ИСТОРИЙ */
+body.dark-theme .story-card {
+    background-color: #000000;
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .story-title {
+    color: #ffffff;
+}
+
+body.dark-theme .story-comment {
+    color: #cccccc;
+}
+
+body.dark-theme .story-author {
+    color: #aaaaaa;
+}
+
+/* 6. ФОРМЫ - ОБНОВЛЕННЫЕ СТИЛИ */
+body.dark-theme .form-container,
+body.dark-theme .question-form-container {
+    background-color: #000000;
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .form-container h3,
+body.dark-theme .question-form-container h4 {
+    color: #ffffff;
+}
+
+body.dark-theme .form-group label {
+    color: #ffffff;
+}
+
+/* Текст внутри инпутов - черный для читаемости */
+body.dark-theme .form-group input,
+body.dark-theme .form-group select,
+body.dark-theme .form-group textarea {
+    background-color: #ffffff;
+    color: #000000;
+    border: 1px solid #555555;
+}
+
+body.dark-theme .checkbox-group label {
+    color: #ffffff;
+}
+
+body.dark-theme .form-submit-btn {
+    background-color: #ff8c00;
+    color: #ffffff;
+}
+
+/* Специальное правило для зеленой кнопки в форме вопросов */
+body.dark-theme #question-form .form-submit-btn {
+    background-color: #28a745 !important;
+    color: #ffffff !important;
+}
+
+body.dark-theme #question-form .form-submit-btn:hover {
+    background-color: #1e7e34 !important;
+}
+
+/* Специально для чекбоксов в форме волонтеров */
+body.dark-theme #volunteer-form .checkbox-group {
+    background-color: #1a1a1a;
+}
+
+body.dark-theme #volunteer-form .checkbox-group label {
+    color: #ffffff;
+}
+
+/* Для разделов в форме волонтеров */
+body.dark-theme .form-section h4 {
+    color: #ff8c00;
+}
+
+/* Для поля возраста - особенно важно */
+body.dark-theme #volunteer-age {
+    color: #000000 !important;
+    background-color: #ffffff !important;
+}
+
+/* Сохраняем темный текст для всех числовых полей */
+body.dark-theme input[type="number"],
+body.dark-theme input[type="tel"],
+body.dark-theme input[type="text"],
+body.dark-theme input[type="email"] {
+    color: #000000;
+    background-color: #ffffff;
+}
+
+/* 7. ФУТЕР "СВЯЖИТЕСЬ С НАМИ" */
+body.dark-theme .footer {
+    background-color: #000000;
+    color: #ffffff;
+    border-top: 1px solid #333333;
+}
+
+body.dark-theme .footer-contacts {
+    background-color: #333333;
+    color: #ffffff;
+    border: 1px solid #555555;
+}
+
+body.dark-theme .footer-contacts h3 {
+    color: #ffffff;
+}
+
+body.dark-theme .contact-label {
+    color: #cccccc;
+}
+
+body.dark-theme .contact-value {
+    color: #ffffff;
+}
+
+body.dark-theme .contact-value a {
+    color: #4dabf7;
+}
+
+body.dark-theme .footer-button {
+    background-color: #ffb700;
+    color: #000000;
+}
+
+/* 8. ДРУГИЕ ЭЛЕМЕНТЫ */
+body.dark-theme .btn-primary {
+    background-color: #ffb700;
+    color: #000000;
+}
+
+body.dark-theme .btn-secondary {
+    background-color: #28a745;
+    color: #ffffff;
+}
+
+body.dark-theme .section-title,
+body.dark-theme .section-subtitle {
+    color: #ffffff;
+}
+
+/* 9. ПЛАВНЫЕ ПЕРЕХОДЫ */
+body.dark-theme .navbar,
+body.dark-theme .about-section,
+body.dark-theme .filters-container,
+body.dark-theme .pet-card,
+body.dark-theme .story-card,
+body.dark-theme .form-container,
+body.dark-theme .footer,
+body.dark-theme .btn-primary,
+body.dark-theme .btn-secondary,
+body.dark-theme input,
+body.dark-theme select,
+body.dark-theme textarea {
+    transition: background-color 0.3s ease, 
+                color 0.3s ease, 
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* 10. ИСПРАВЛЕНИЕ ДЛЯ ЛОГОТИПА В ТЕМНОЙ ТЕМЕ */
+body.dark-theme .logo {
+    filter: brightness(0) invert(1);
+}
+
+body.dark-theme .about-logo-bottom {
+    filter: brightness(0) invert(1);
+}
+
+/* 11. ИСПРАВЛЕНИЕ ДЛЯ НАДПИСЕЙ В РАЗДЕЛЕ "О НАС" */
+body.dark-theme .about-section .about-title {
+    color: #ffffff;
+    text-shadow: none;
+}
+
+body.dark-theme .colored-text {
+    background: linear-gradient(45deg, #ff8c00, #ffb700, #28a745);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+body.dark-theme .about-intro {
+    color: #ffffff;
+}
+
+body.dark-theme .about-details p,
+body.dark-theme .about-details li {
+    color: #ffffff;
+}
+
+body.dark-theme .stat-label {
+    color: #ffffff;
+}
+
+body.dark-theme .about-details h3 {
+    color: #ff8c00;
+}
+
+/* 12. СИНЕ-ОРАНЖЕВЫЙ ФОН ДЛЯ ЗНАЧКА ТЕМЫ */
+body.dark-theme .theme-toggle {
+    background: linear-gradient(135deg, #0066cc, #ff8c00);
+    color: white;
+}
+
+/* 13. ИСПРАВЛЕНИЕ ДЛЯ БУРГЕР-МЕНЮ В ТЕМНОЙ ТЕМЕ */
+body.dark-theme .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 0.8)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    filter: brightness(0.9);
+}
+
+body.dark-theme .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.3);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .navbar-toggler:hover {
+    border-color: rgba(255, 140, 0, 0.5);
+    background-color: rgba(255, 140, 0, 0.1);
+}
+
+body.dark-theme .navbar-toggler:focus {
+    box-shadow: 0 0 0 2px rgba(255, 140, 0, 0.25);
+}
+
+/* 14. ИСПРАВЛЕНИЕ ДЛЯ РАСКРЫВАЮЩЕГОСЯ МЕНЮ */
+body.dark-theme .navbar-collapse {
+    background-color: rgba(0, 0, 0, 0.95);
+    border-radius: 8px;
+    margin-top: 0.5rem;
+    padding: 1rem;
+    border: 1px solid #333;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-theme .navbar-nav .nav-link {
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    margin: 0.2rem 0;
+    transition: all 0.3s ease;
+}
+
+body.dark-theme .navbar-nav .nav-link:hover {
+    background-color: rgba(255, 140, 0, 0.2);
+    color: #ff8c00;
+}
+
+body.dark-theme .navbar-nav .nav-item:not(:last-child) .nav-link {
+    border-bottom: 1px solid #333;
+}
+
+/* Для мобильных устройств */
+@media (max-width: 991px) {
+    body.dark-theme .navbar-collapse {
+        position: absolute;
+        top: 100%;
+        left: 15px;
+        right: 15px;
+        z-index: 1001;
+        backdrop-filter: blur(10px);
+        background-color: rgba(0, 0, 0, 0.9);
+    }
+    
+    body.dark-theme .nav-button {
+        background-color: #28a745;
+        color: #ffffff;
+        margin-top: 1rem;
+        width: 100%;
+        text-align: center;
+    }
+    
+    body.dark-theme .nav-button:hover {
+        background-color: #1e7e34;
+    }
+}
+
+/* Для очень маленьких экранов - дополнительное исправление */
+@media (max-width: 768px) {
+    body.dark-theme .about-section .about-title,
+    body.dark-theme .colored-text,
+    body.dark-theme .about-intro,
+    body.dark-theme .about-details p,
+    body.dark-theme .about-details li,
+    body.dark-theme .stat-label {
+        color: #ffffff;
+    }
+}

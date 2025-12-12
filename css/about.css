@@ -1,0 +1,220 @@
+.about-section {
+    padding: 4rem 0;
+    background-color: #f8f9fa;
+    position: relative;
+}
+
+.about-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.about-section .about-header .about-title {
+    color: #000000;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    text-shadow: none;
+}
+
+.colored-text {
+    background: linear-gradient(45deg, #ff8c00, #ffb700, #28a745);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: bold;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.about-intro {
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #000000;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.about-details h3 {
+    color: #ff8c00;
+    margin: 1.5rem 0 1rem 0;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.about-details p {
+    color: #000000;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.about-details ul {
+    padding-left: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.about-details li {
+    margin-bottom: 0.5rem;
+    line-height: 1.5;
+    color: #000000;
+}
+
+/* Контейнер для статистики и логотипа */
+.about-stats-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-between;
+    min-height: 500px;
+}
+
+.about-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    flex: 0 0 auto;
+}
+
+.stat-item {
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 80px;
+    margin: 0;
+}
+
+.stat-item:hover {
+    transform: translateY(-3px);
+}
+
+.stat-number {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ff8c00;
+    margin-bottom: 0.3rem;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    color: #000000;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+/* Логотип под статистикой */
+.about-logo-bottom {
+    height: 360px;
+    display: block;
+    margin: 2rem auto 0;
+    width: auto;
+    flex: 0 0 auto;
+}
+
+/* Адаптивность для раздела "О нас" */
+@media (max-width: 991px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .about-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .about-stats-container {
+        min-height: 450px;
+    }
+    
+    .about-logo-bottom {
+        height: 270px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-section {
+        padding: 3rem 0;
+    }
+    
+    .about-title {
+        font-size: 2rem;
+        color: #000000;
+        text-shadow: none;
+    }
+    
+    .about-intro {
+        font-size: 1.1rem;
+    }
+    
+    .about-details h3 {
+        font-size: 1.3rem;
+        font-weight: 700;
+    }
+    
+    .about-stats {
+        grid-template-columns: 1fr;
+        gap: 0.8rem;
+    }
+    
+    .stat-item {
+        padding: 0.8rem;
+        min-height: 70px;
+    }
+    
+    .stat-number {
+        font-size: 1.6rem;
+    }
+    
+    .about-stats-container {
+        min-height: 400px;
+    }
+    
+    .about-logo-bottom {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-section {
+        padding: 2rem 0;
+    }
+    
+    .about-title {
+        font-size: 1.8rem;
+        color: #000000;
+        text-shadow: none;
+    }
+    
+    .about-intro {
+        font-size: 1rem;
+    }
+    
+    .about-details h3 {
+        font-size: 1.1rem;
+        font-weight: 700;
+    }
+    
+    .about-details p,
+    .about-details li {
+        font-size: 0.9rem;
+    }
+    
+    .about-stats-container {
+        min-height: 350px;
+    }
+    
+    .about-logo-bottom {
+        height: 150px;
+    }
+}

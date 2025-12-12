@@ -1,0 +1,385 @@
+.visit-section {
+    padding: 4rem 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.visit-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 0;
+}
+
+.visit-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+.visit-section .section-title {
+    color: #ffffff;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.visit-section .section-subtitle {
+    color: #ffffff;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.8);
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ОБНОВЛЕННЫЕ СТИЛИ ДЛЯ ФОРМ */
+.visit-forms {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-top: 3rem;
+    align-items: stretch;
+}
+
+/* Контейнер для левой колонки (две отдельные формы) */
+.left-forms-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Основной контейнер формы */
+.form-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.form-container h3 {
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+    text-align: center;
+    border-bottom: 2px solid #ff8c00;
+    padding-bottom: 0.5rem;
+}
+
+.visit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #ff8c00;
+    box-shadow: 0 0 0 2px rgba(255, 140, 0, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+    cursor: pointer;
+    margin-bottom: 0.3rem;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-right: 0.5rem;
+    transform: scale(1.1);
+}
+
+.form-submit-btn {
+    background-color: #ff8c00;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 1rem;
+}
+
+.form-submit-btn:hover {
+    background-color: #e67a00;
+}
+
+/* Стили для формы "Задайте нам вопрос" */
+.question-form-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.question-form-container h4 {
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-size: 1.2rem;
+    text-align: center;
+    border-bottom: 1px solid #28a745;
+    padding-bottom: 0.5rem;
+}
+
+.question-form-container .visit-form {
+    gap: 1rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.question-form-container .form-submit-btn {
+    background-color: #28a745;
+    margin-top: auto;
+}
+
+.question-form-container .form-submit-btn:hover {
+    background-color: #1e7e34;
+}
+
+/* Стили для разделов формы волонтера */
+.form-section {
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.form-section:last-of-type {
+    border-bottom: none;
+    margin-bottom: 1rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-section h4 {
+    color: #333;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-left: 3px solid #28a745;
+    padding-left: 0.75rem;
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+}
+
+/* Специфические стили для формы волонтера */
+#volunteer-form {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+#volunteer-form .form-group {
+    margin-bottom: 0.8rem;
+}
+
+#volunteer-form .checkbox-group {
+    max-height: 200px;
+    overflow-y: auto;
+    padding: 0.5rem;
+    border: 1px solid #e9ecef;
+    border-radius: 4px;
+    background-color: #f8f9fa;
+    flex-grow: 1;
+}
+
+#volunteer-form .checkbox-group label {
+    padding: 0.3rem 0;
+    font-size: 0.9rem;
+}
+
+#volunteer-form .form-section:first-child {
+    padding-top: 0;
+}
+
+#volunteer-form .form-section:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+#volunteer-form .form-submit-btn {
+    margin-top: auto;
+}
+
+/* Адаптивность для форм */
+@media (max-width: 991px) {
+    .visit-forms {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .left-forms-container {
+        gap: 1.5rem;
+    }
+    
+    .question-form-container {
+        margin-top: 0;
+    }
+    
+    .form-section {
+        margin-bottom: 1.5rem;
+        padding-bottom: 1rem;
+    }
+    
+    .form-section h4 {
+        font-size: 1rem;
+    }
+    
+    #volunteer-form .checkbox-group {
+        max-height: 180px;
+    }
+}
+
+@media (max-width: 768px) {
+    .visit-section {
+        padding: 3rem 0;
+    }
+    
+    .visit-section .section-title {
+        font-size: 2rem;
+    }
+    
+    .visit-section .section-subtitle {
+        font-size: 1rem;
+    }
+    
+    .form-container,
+    .question-form-container {
+        padding: 1.5rem;
+    }
+    
+    .question-form-container h4 {
+        font-size: 1.1rem;
+    }
+    
+    .form-section {
+        margin-bottom: 1.5rem;
+        padding-bottom: 1rem;
+    }
+    
+    .form-section h4 {
+        font-size: 1rem;
+    }
+    
+    #volunteer-form .checkbox-group {
+        max-height: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .visit-section {
+        padding: 2rem 0;
+    }
+    
+    .visit-section .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .visit-section .section-subtitle {
+        font-size: 0.9rem;
+        padding: 0 1rem;
+    }
+    
+    .form-container,
+    .question-form-container {
+        padding: 1rem;
+    }
+    
+    .visit-form {
+        gap: 1rem;
+    }
+    
+    .question-form-container h4 {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .question-form-container .visit-form {
+        gap: 0.8rem;
+    }
+    
+    .form-section {
+        margin-bottom: 1rem;
+        padding-bottom: 0.8rem;
+    }
+    
+    .form-section h4 {
+        font-size: 0.95rem;
+        padding-left: 0.5rem;
+    }
+    
+    #volunteer-form .checkbox-group {
+        max-height: 120px;
+    }
+    
+    .checkbox-group label {
+        font-size: 0.85rem;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 0.6rem;
+        font-size: 0.95rem;
+    }
+    
+    .form-submit-btn {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.95rem;
+    }
+}

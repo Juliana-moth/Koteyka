@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Котейка - Приют для кошек</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/pets.css">
+    <link rel="stylesheet" href="css/stories.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/modal.css">
+</head>
+<body>
+
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <div class="navbar-brand">
+                <img src="img/КОТЕЙКА.svg" alt="Логотип Котейка" class="logo">
+                <a href="index.html" class="site-title">Котейка</a>
+            </div>
+            
+            <!-- Переключатель темы в навигации -->
+            <div class="theme-switcher nav-theme-switcher">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Переключить тему">
+                    <span id="theme-icon">🌙</span>
+                </button>
+            </div>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">О нас</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pets">Наши питомцы</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacts">Контакты</a>
+                    </li>
+                </ul>
+                <button class="nav-button" onclick="document.getElementById('question-form').scrollIntoView({behavior: 'smooth'})">Задайте нам вопрос</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главный раздел -->
+    <section class="hero" style="background-image: url('img/фон-котики.jpg');">
+        <div class="container">
+            <h1 class="hero-title">85% россиян держат дома хотя бы одну кошку!</h1>
+            <p class="hero-text">
+                Кошки и котята в добрые руки (Москва)<br>
+                На нашем сайте частного приюта представлены все возможные типы кошек: котята, подростки, взрослые котики и кошечки, всех цветов и окрасов, ласковые и пугливые, пушистые и гладкошерстные — на любой вкус. Все они мечтают об одном — тёплом доме и любящих хозяевах!<br>
+                (Все наши котики простерилизованы или кастрированы согласно возрасту, привиты, чипированы, имеют ветеринарные паспорта.)
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('pets').scrollIntoView({behavior: 'smooth'})">Выберите котика</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('stories').scrollIntoView({behavior: 'smooth'})">Истории усыновленных питомцев</button>
+            </div>
+        </div>
+    </section>
+
+        <!-- Раздел "О нас" -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-header">
+                <h2 class="section-title about-title">О приюте <span class="colored-text">"Котейка"</span></h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">Добро пожаловать в приют "Котейка" - место, где бездомные кошки находят любовь, заботу и второй шанс на счастливую жизнь.</p>
+                    
+                    <div class="about-details">
+                        <h3>Наша история</h3>
+                        <p>Приют "Котейка" был основан в 2015 году группой энтузиастов, которые не могли оставаться равнодушными к судьбе бездомных животных. Начиная с помощи нескольким кошкам, сегодня мы выросли в полноценный приют, который ежегодно находит дома для сотен питомцев.</p>
+                        
+                        <h3>Что мы делаем</h3>
+                        <ul>
+                            <li>Спасаем кошек с улиц Москвы и Подмосковья</li>
+                            <li>Обеспечиваем полноценную ветеринарную помощь</li>
+                            <li>Социализируем животных и готовим к жизни в семье</li>
+                            <li>Ищем ответственных и любящих хозяев</li>
+                            <li>Консультируем новых владельцев по всем вопросам</li>
+                        </ul>
+                        
+                        <h3>Наши принципы</h3>
+                        <p>Мы верим, что каждое животное заслуживает любви и заботы. Все наши подопечные проходят карантин, полный медицинский осмотр, вакцинацию, стерилизацию и получают чипы перед тем, как отправиться в новый дом.</p>
+                    </div>
+                </div>
+                
+                <div class="about-stats-container">
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">1500+</div>
+                            <div class="stat-label">Счастливых котиков</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">8 лет</div>
+                            <div class="stat-label">Успешной работы</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Активных волонтеров</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Любви и заботы</div>
+                        </div>
+                    </div>
+                    <!-- Логотип под статистикой - компактный -->
+                    <img src="img/КОТЕЙКА.svg" alt="Логотип Котейка" class="about-logo-bottom">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Раздел с карточками питомцев -->
+    <section class="pets-section" id="pets" style="background-image: url('img/box.jpg');">
+        <div class="container">
+            <h2 class="section-title">Наши питомцы</h2>
+            <p class="section-subtitle">Найдите своего нового друга среди наших подопечных</p>
+        
+        <!-- Система фильтрации -->
+        <div class="filters-container">
+            <!-- Поиск по кличке -->
+            <div class="search-container">
+                <label for="name-search">Поиск по кличке:</label>
+                <div class="search-wrapper">
+                    <div class="search-input-wrapper">
+                        <input type="text" 
+                               id="name-search" 
+                               class="search-input" 
+                               placeholder="Введите кличку питомца..."
+                               aria-label="Поиск по кличке питомца">
+                    </div>
+                    <button id="search-btn" class="search-btn" aria-label="Найти питомца">
+                        Найти
+                    </button>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <label for="gender-filter">Пол:</label>
+                <select id="gender-filter" class="filter-select">
+                    <option value="all">Все</option>
+                    <option value="male">Мальчик</option>
+                    <option value="female">Девочка</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label for="age-filter">Возраст:</label>
+                <select id="age-filter" class="filter-select">
+                    <option value="all">Любой</option>
+                    <option value="kitten">Котенок (до 1 года)</option>
+                    <option value="young">Молодой (1-3 года)</option>
+                    <option value="adult">Взрослый (4-7 лет)</option>
+                    <option value="senior">Пожилой (8+ лет)</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label for="fur-filter">Тип шерсти:</label>
+                <select id="fur-filter" class="filter-select">
+                    <option value="all">Любой</option>
+                    <option value="short">Короткошерстный</option>
+                    <option value="long">Длинношерстный</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label for="color-filter">Окрас:</label>
+                <select id="color-filter" class="filter-select">
+                    <option value="all">Любой</option>
+                    <option value="black">Черный</option>
+                    <option value="white">Белый</option>
+                    <option value="gray">Серый</option>
+                    <option value="ginger">Рыжий</option>
+                    <option value="tricolor">Черепаховый</option>
+                    <option value="tabby">Табби</option>
+                </select>
+            </div>
+            
+            <button id="reset-filters" class="reset-btn">Сбросить фильтры</button>
+        </div>
+
+            <!-- Сетка карточек питомцев -->
+            <div class="pets-grid" id="pets-grid">
+                <!-- Карточка 1 -->
+                <div class="pet-card" data-gender="male" data-age="young" data-fur="short" data-color="gray">
+                    <img src="img/cat1.jpg" alt="Мурзик" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Мурзик</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Мальчик</span>
+                            <span class="pet-detail">2 года</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Серый</span>
+                        </div>
+                        <p class="pet-description">Очень ласковый и игривый котик. Любит внимание и общение с людьми. Отлично ладит с детьми.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="pet-card" data-gender="female" data-age="kitten" data-fur="long" data-color="white">
+                    <img src="img/cat2.jpg" alt="Снежка" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Снежка</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">6 месяцев</span>
+                            <span class="pet-detail">Длинношерстный</span>
+                            <span class="pet-detail">Белый</span>
+                        </div>
+                        <p class="pet-description">Нежная и пушистая кошечка. Очень любопытная и активная. Обожает игры с мячиком.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="pet-card" data-gender="male" data-age="adult" data-fur="short" data-color="ginger">
+                    <img src="img/cat3.jpg" alt="Рыжик" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Рыжик</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Мальчик</span>
+                            <span class="pet-detail">5 лет</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Рыжий</span>
+                        </div>
+                        <p class="pet-description">Спокойный и уравновешенный котик. Идеален для семьи с детьми. Любит спать на коленях.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="pet-card" data-gender="female" data-age="young" data-fur="short" data-color="black">
+                    <img src="img/cat4.jpg" alt="Багира" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Багира</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">1.5 года</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Черный</span>
+                        </div>
+                        <p class="pet-description">Элегантная и грациозная кошечка. Немного стеснительная, но очень добрая. Любит тишину.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+
+                <!-- Карточка 5 -->
+                <div class="pet-card" data-gender="male" data-age="senior" data-fur="long" data-color="tabby">
+                    <img src="img/cat5.jpg" alt="Барсик" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Барсик</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Мальчик</span>
+                            <span class="pet-detail">9 лет</span>
+                            <span class="pet-detail">Длинношерстный</span>
+                            <span class="pet-detail">Табби</span>
+                        </div>
+                        <p class="pet-description">Мудрый и спокойный котик. Ищет тихий дом для спокойной жизни. Опытный мышелов.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 6 -->
+                <div class="pet-card" data-gender="female" data-age="adult" data-fur="long" data-color="tricolor">
+                    <img src="img/cat6.jpg" alt="Маркиза" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Маркиза</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">4 года</span>
+                            <span class="pet-detail">Длинношерстный</span>
+                            <span class="pet-detail">Черепаховый</span>
+                        </div>
+                        <p class="pet-description">Красивая и независимая кошечка. Любит уют и комфорт. Обожает мягкие подушки.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 7 -->
+                <div class="pet-card" data-gender="male" data-age="kitten" data-fur="short" data-color="tabby">
+                    <img src="img/cat7.jpg" alt="Васька" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Васька</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Мальчик</span>
+                            <span class="pet-detail">4 месяца</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Табби</span>
+                        </div>
+                        <p class="pet-description">Энергичный и любознательный котенок. Всегда готов к играм и приключениям. Очень общительный.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 8 -->
+                <div class="pet-card" data-gender="female" data-age="young" data-fur="short" data-color="gray">
+                    <img src="img/cat8.jpg" alt="Луна" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Луна</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">2 года</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Серый</span>
+                        </div>
+                        <p class="pet-description">Нежная и ласковая кошечка. Обожает сидеть на коленях и мурлыкать. Преданный друг.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 9 -->
+                <div class="pet-card" data-gender="male" data-age="adult" data-fur="long" data-color="black">
+                    <img src="img/cat9.jpg" alt="Уголёк" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Уголёк</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Мальчик</span>
+                            <span class="pet-detail">6 лет</span>
+                            <span class="pet-detail">Длинношерстный</span>
+                            <span class="pet-detail">Черный</span>
+                        </div>
+                        <p class="pet-description">Величественный и спокойный котик с шикарной черной шерстью. Любит наблюдать за птицами.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 10 -->
+                <div class="pet-card" data-gender="female" data-age="senior" data-fur="short" data-color="white">
+                    <img src="img/cat10.jpg" alt="Белянка" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Белянка</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">10 лет</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Белый</span>
+                        </div>
+                        <p class="pet-description">Мудрая и спокойная кошечка с нежным характером. Идеальна для пожилых людей.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 11 -->
+                <div class="pet-card" data-gender="male" data-age="kitten" data-fur="long" data-color="ginger">
+                    <img src="img/cat11.jpg" alt="Солнышко" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Солнышко</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Мальчик</span>
+                            <span class="pet-detail">8 месяцев</span>
+                            <span class="pet-detail">Длинношерстный</span>
+                            <span class="pet-detail">Рыжий</span>
+                        </div>
+                        <p class="pet-description">Яркий и веселый котенок, который приносит радость в каждый дом. Любит бегать за бантиком.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 12 -->
+                <div class="pet-card" data-gender="female" data-age="young" data-fur="long" data-color="tricolor">
+                    <img src="img/cat12.jpg" alt="Радуга" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Радуга</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">1 год</span>
+                            <span class="pet-detail">Длинношерстный</span>
+                            <span class="pet-detail">Черепаховый</span>
+                        </div>
+                        <p class="pet-description">Яркая и необычная кошечка с уникальным трехцветным окрасом. Очень игривая и дружелюбная.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 13 -->
+                <div class="pet-card" data-gender="male" data-age="adult" data-fur="short" data-color="ginger">
+                    <img src="img/cat13.jpg" alt="Тигр" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Тигр</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Мальчик</span>
+                            <span class="pet-detail">4 года</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Рыжий</span>
+                        </div>
+                        <p class="pet-description">Активный и игривый котик с красивым полосатым окрасом. Обожает высоту и лазать по деревьям.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 14 -->
+                <div class="pet-card" data-gender="female" data-age="senior" data-fur="long" data-color="gray">
+                    <img src="img/cat14.jpg" alt="Дымка" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Дымка</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">11 лет</span>
+                            <span class="pet-detail">Длинношерстный</span>
+                            <span class="pet-detail">Серый</span>
+                        </div>
+                        <p class="pet-description">Спокойная и мудрая кошечка с красивой дымчатой шерстью. Любит неспешные прогулки.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 15 -->
+                <div class="pet-card" data-gender="male" data-age="kitten" data-fur="short" data-color="white">
+                    <img src="img/cat15.jpg" alt="Облачко" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Облачко</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Мальчик</span>
+                            <span class="pet-detail">5 месяцев</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Белый</span>
+                        </div>
+                        <p class="pet-description">Нежный и ласковый котенок, похожий на пушистое облачко. Очень тихий и послушный.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 16 -->
+                <div class="pet-card" data-gender="female" data-age="young" data-fur="short" data-color="ginger">
+                    <img src="img/cat16.jpg" alt="Рыжуля" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Рыжуля</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">2.5 года</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Рыжий</span>
+                        </div>
+                        <p class="pet-description">Редкая рыжая кошечка с ярким характером и игривым нравом. Любит внимание и ласку.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 17 -->
+                <div class="pet-card" data-gender="female" data-age="adult" data-fur="long" data-color="tricolor">
+                    <img src="img/cat17.jpg" alt="Черепашка" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Черепашка</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">5 лет</span>
+                            <span class="pet-detail">Длинношерстный</span>
+                            <span class="pet-detail">Черепаховый</span>
+                        </div>
+                        <p class="pet-description">Удивительно заботливая кошка - большая радость для детей! Очень общительная и умная.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 18 -->
+                <div class="pet-card" data-gender="female" data-age="senior" data-fur="short" data-color="tabby">
+                    <img src="img/cat18.jpg" alt="Полосочка" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Полосочка</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">8 лет</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Табби</span>
+                        </div>
+                        <p class="pet-description">Спокойная кошечка с красивым полосатым узором на шерсти. Любит тепло и уют.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 19 -->
+                <div class="pet-card" data-gender="male" data-age="kitten" data-fur="short" data-color="black">
+                    <img src="img/cat19.jpg" alt="Ночка" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Черныш</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Мальчик</span>
+                            <span class="pet-detail">7 месяцев</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Черный</span>
+                        </div>
+                        <p class="pet-description">Загадочный черный котенок с блестящей шерстью. Очень любопытный и смелый.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 20 -->
+                <div class="pet-card" data-gender="female" data-age="young" data-fur="long" data-color="white">
+                    <img src="img/cat20.jpg" alt="Жемчужина" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Жемчужина</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">1 год</span>
+                            <span class="pet-detail">Длинношерстный</span>
+                            <span class="pet-detail">Белый</span>
+                        </div>
+                        <p class="pet-description">Белоснежная красавица с роскошной пушистой шерстью. Очень нежная и грациозная.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 21 -->
+                <div class="pet-card" data-gender="male" data-age="kitten" data-fur="short" data-color="gray">
+                    <img src="img/cat21.jpg" alt="Серебро" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Серебро</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Мальчик</span>
+                            <span class="pet-detail">3 месяца</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Серый</span>
+                        </div>
+                        <p class="pet-description">Элегантный котик с серебристой шерстью и аристократическими манерами. Любит порядок.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 22 -->
+                <div class="pet-card" data-gender="female" data-age="senior" data-fur="long" data-color="ginger">
+                    <img src="img/cat22.jpg" alt="Осень" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Осень</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">9 лет</span>
+                            <span class="pet-detail">Длинношерстный</span>
+                            <span class="pet-detail">Рыжий</span>
+                        </div>
+                        <p class="pet-description">Теплая и уютная кошечка с рыжей шерстью, как осенние листья. Очень мудрая и спокойная.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 23 -->
+                <div class="pet-card" data-gender="female" data-age="kitten" data-fur="short" data-color="tricolor">
+                    <img src="img/cat23.jpg" alt="Пикассо" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Пикассо</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">9 месяцев</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Черепаховый</span>
+                        </div>
+                        <p class="pet-description">Уникальный трехцветный котенок с необычным рисунком на шерсти. Очень творческий и игривый.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 24 -->
+                <div class="pet-card" data-gender="female" data-age="young" data-fur="short" data-color="tabby">
+                    <img src="img/cat24.jpg" alt="Зебра" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Зебра</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">2 года</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Табби</span>
+                        </div>
+                        <p class="pet-description">Активная кошечка с ярким полосатым окрасом и веселым характером. Любит бегать и играть.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 25 -->
+                <div class="pet-card" data-gender="male" data-age="adult" data-fur="long" data-color="black">
+                    <img src="img/cat25.jpg" alt="Ворон" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Ворон</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Мальчик</span>
+                            <span class="pet-detail">7 лет</span>
+                            <span class="pet-detail">Длинношерстный</span>
+                            <span class="pet-detail">Черный</span>
+                        </div>
+                        <p class="pet-description">Загадочный черный котик с пронзительным взглядом. Очень преданный и верный друг.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 26 -->
+                <div class="pet-card" data-gender="female" data-age="senior" data-fur="short" data-color="white">
+                    <img src="img/cat26.jpg" alt="Зима" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Зима</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">12 лет</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Белый</span>
+                        </div>
+                        <p class="pet-description">Мудрая белая кошечка, пережившая много зим и знающая цену теплу. Очень спокойная.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 27 -->
+                <div class="pet-card" data-gender="male" data-age="kitten" data-fur="long" data-color="gray">
+                    <img src="img/cat27.jpg" alt="Дымок" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Дымок</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Мальчик</span>
+                            <span class="pet-detail">10 месяцев</span>
+                            <span class="pet-detail">Длинношерстный</span>
+                            <span class="pet-detail">Серый</span>
+                        </div>
+                        <p class="pet-description">Пушистый серый котенок, похожий на клубок дыма. Очень мягкий и нежный.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 28 -->
+                <div class="pet-card" data-gender="female" data-age="young" data-fur="long" data-color="ginger">
+                    <img src="img/cat28.jpg" alt="Заката" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Заката</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">1.5 года</span>
+                            <span class="pet-detail">Длинношерстный</span>
+                            <span class="pet-detail">Рыжий</span>
+                        </div>
+                        <p class="pet-description">Рыжая красавица с шерстью цвета заходящего солнца. Очень ласковая и нежная.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 29 -->
+                <div class="pet-card" data-gender="female" data-age="adult" data-fur="short" data-color="tricolor">
+                    <img src="img/cat29.jpg" alt="Клевер" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Клевер</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">6 лет</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Черепаховый</span>
+                        </div>
+                        <p class="pet-description">Счастливая трехцветная кошечка, приносящая удачу своим хозяевам. Очень дружелюбная.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 30 -->
+                <div class="pet-card" data-gender="female" data-age="senior" data-fur="long" data-color="tabby">
+                    <img src="img/cat30.jpg" alt="Тигрица" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Тигрица</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">10 лет</span>
+                            <span class="pet-detail">Длинношерстный</span>
+                            <span class="pet-detail">Табби</span>
+                        </div>
+                        <p class="pet-description">Величественная кошечка с полосатым окрасом и спокойным характером. Опытная охотница.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 31 -->
+                <div class="pet-card" data-gender="male" data-age="kitten" data-fur="short" data-color="black">
+                    <img src="img/cat31.jpg" alt="Тень" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Тень</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Мальчик</span>
+                            <span class="pet-detail">3 месяца</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Черный</span>
+                        </div>
+                        <p class="pet-description">Маленький черный котенок, который следует за вами как тень. Очень преданный и верный.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 32 -->
+                <div class="pet-card" data-gender="female" data-age="young" data-fur="short" data-color="white">
+                    <img src="img/cat32.jpg" alt="Нежность" class="pet-image">
+                    <div class="pet-info">
+                        <h3 class="pet-name">Нежность</h3>
+                        <div class="pet-details">
+                            <span class="pet-detail">Девочка</span>
+                            <span class="pet-detail">2 года</span>
+                            <span class="pet-detail">Короткошерстный</span>
+                            <span class="pet-detail">Белый</span>
+                        </div>
+                        <p class="pet-description">Очень ласковая и нежная кошечка, которая обожает внимание. Любит спать в обнимку.</p>
+                        <button class="pet-button">Узнать больше</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+ <!-- Раздел "Истории усыновленных питомцев" -->
+    <section class="stories-section" id="stories" style="background-image: url('img/корзинка.jpg');">
+        <div class="container">
+            <h2 class="section-title">Истории усыновленных питомцев</h2>
+            <p class="section-subtitle">Наши выпускники и их новые семьи делятся впечатлениями</p>
+            
+            <div class="stories-grid">
+                <!-- История 1 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="img/story1.jpg" alt="Мурка в новом доме">
+                    </div>
+                    <div class="story-content">
+                        <h3 class="story-title">Мурка</h3>
+                        <div class="story-comment">
+                            "Мурка стала настоящим членом нашей семьи! Она такая ласковая и умная. Спасибо приюту за нашего пушистого друга!"
+                        </div>
+                        <div class="story-author">- Семья Ивановых</div>
+                    </div>
+                </div>
+
+                <!-- История 2 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="img/story2.jpg" alt="Барсик с новыми хозяевами">
+                    </div>
+                    <div class="story-content">
+                        <h3 class="story-title">Барсик</h3>
+                        <div class="story-comment">
+                            "Барсик принес столько радости в наш дом! Дети обожают играть с ним, а вечером он мурлыкает у нас на коленях. Идеальный питомец!"
+                        </div>
+                        <div class="story-author">- Петр и Ольга</div>
+                    </div>
+                </div>
+
+                <!-- История 3 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="img/story3.jpg" alt="Рыжик в новой семье">
+                    </div>
+                    <div class="story-content">
+                        <h3 class="story-title">Рыжик</h3>
+                        <div class="story-comment">
+                            "Рыжик - самое лучшее, что случилось с нами в этом году! Он такой игривый и веселый. Спасибо 'Котейке' за профессиональный подход!"
+                        </div>
+                        <div class="story-author">- Елена Сидорова</div>
+                    </div>
+                </div>
+
+                <!-- История 4 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="img/story4.jpg" alt="Снежка с пожилой хозяйкой">
+                    </div>
+                    <div class="story-content">
+                        <h3 class="story-title">Снежка</h3>
+                        <div class="story-comment">
+                            "Снежка скрасила мое одиночество. Она всегда рядом, мурлычет и дарит свою любовь. Лучшего компаньона не найти!"
+                        </div>
+                        <div class="story-author">- Надежда Петровна</div>
+                    </div>
+                </div>
+
+                <!-- История 5 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="img/story5.jpg" alt="Васька с детьми">
+                    </div>
+                    <div class="story-content">
+                        <h3 class="story-title">Васька</h3>
+                        <div class="story-comment">
+                            "Васька - настоящий друг для наших детей! Он терпеливый, ласковый и очень игривый. Приют помог нам найти идеального питомца."
+                        </div>
+                        <div class="story-author">- Семья Комаровых</div>
+                    </div>
+                </div>
+
+                <!-- История 6 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="img/story6.jpg" alt="Маркиза в новом доме">
+                    </div>
+                    <div class="story-content">
+                        <h3 class="story-title">Маркиза</h3>
+                        <div class="story-comment">
+                            "Маркиза - королева нашего дома! Ее грация и ум покоряют всех гостей. Спасибо за возможность дать ей любящую семью!"
+                        </div>
+                        <div class="story-author">- Анна и Максим</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Раздел "Хотите приехать?" -->
+    <section class="visit-section" id="visit" style="background-image: url('img/белый.jpg');">
+        <div class="container">
+            <h2 class="section-title">Хотите приехать?</h2>
+            <p class="section-subtitle">Заполните форму, и мы свяжемся с вами для организации визита</p>
+            
+            <div class="visit-forms">
+                <!-- Левая колонка - две формы -->
+                <div class="left-forms-container">
+                    <!-- Форма для потенциальных хозяев -->
+                    <div class="form-container">
+                        <h3>Хочу забрать питомца</h3>
+                        <form class="visit-form" id="adoption-form">
+                            <div class="form-group">
+                                <label for="adoption-name">Ваше имя</label>
+                                <input type="text" id="adoption-name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="adoption-phone">Телефон</label>
+                                <input type="tel" id="adoption-phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="adoption-email">Email</label>
+                                <input type="email" id="adoption-email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="adoption-pet">Интересует питомец</label>
+                                <select id="adoption-pet" name="pet">
+                                    <option value="">Еще не определился</option>
+                                    <option value="murzik">Мурзик</option>
+                                    <option value="snezhka">Снежка</option>
+                                    <option value="ryzhik">Рыжик</option>
+                                    <option value="bagira">Багира</option>
+                                    <option value="barsik">Барсик</option>
+                                    <option value="markiza">Маркиза</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="adoption-experience">Опыт содержания животных</label>
+                                <textarea id="adoption-experience" name="experience" placeholder="Расскажите о вашем опыте с животными..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="adoption-date">Предпочтительная дата визита</label>
+                                <input type="date" id="adoption-date" name="visit_date">
+                            </div>
+                            <button type="submit" class="form-submit-btn">Отправить заявку</button>
+                        </form>
+                    </div>
+
+                    <!-- Форма "Задайте нам вопрос" -->
+                    <div class="question-form-container">
+                        <h4>Задайте нам вопрос</h4>
+                        <form class="visit-form" id="question-form">
+                            <div class="form-group">
+                                <label for="question-name">Ваше имя</label>
+                                <input type="text" id="question-name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="question-phone">Телефон</label>
+                                <input type="tel" id="question-phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="question-email">Email</label>
+                                <input type="email" id="question-email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="question-text">Ваш вопрос</label>
+                                <textarea id="question-text" name="question" required placeholder="Задайте любой вопрос о наших питомцах или процессе усыновления..."></textarea>
+                            </div>
+                            <button type="submit" class="form-submit-btn">Отправить вопрос</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Правая колонка - форма для волонтеров -->
+                <div class="form-container">
+                    <h3>Хочу стать волонтером</h3>
+                    <form class="visit-form" id="volunteer-form">
+                        <!-- Основная информация -->
+                        <div class="form-section">
+                            <h4>Основная информация</h4>
+                            <div class="form-group">
+                                <label for="volunteer-name">Ваше имя</label>
+                                <input type="text" id="volunteer-name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="volunteer-phone">Телефон</label>
+                                <input type="tel" id="volunteer-phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="volunteer-email">Email</label>
+                                <input type="email" id="volunteer-email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="volunteer-age">Возраст</label>
+                                <input type="number" id="volunteer-age" name="age" min="16" max="80" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="volunteer-city">Город проживания</label>
+                                <input type="text" id="volunteer-city" name="city" required placeholder="Москва">
+                            </div>
+                        </div>
+
+                        <!-- Виды помощи -->
+                        <div class="form-section">
+                            <h4>Чем хотите помогать?</h4>
+                            <div class="checkbox-group">
+                                <label>
+                                    <input type="checkbox" name="activities" value="walking"> Выгул животных
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="activities" value="cleaning"> Уборка помещений
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="activities" value="feeding"> Кормление
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="activities" value="socialization"> Социализация животных
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="activities" value="events"> Помощь на мероприятиях
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="activities" value="transport"> Транспортировка
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="activities" value="fostering"> Передержка животных
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="activities" value="fundraising"> Фандрайзинг и сбор средств
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="activities" value="administration"> Административная работа
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- График работы -->
+                        <div class="form-section">
+                            <h4>График и доступность</h4>
+                            <div class="form-group">
+                                <label for="volunteer-frequency">Как часто можете помогать?</label>
+                                <select id="volunteer-frequency" name="frequency" required>
+                                    <option value="">Выберите вариант</option>
+                                    <option value="daily">Ежедневно</option>
+                                    <option value="weekly">Несколько раз в неделю</option>
+                                    <option value="weekends">По выходным</option>
+                                    <option value="weekdays">По будням</option>
+                                    <option value="flexible">По гибкому графику</option>
+                                    <option value="remote">Удаленно</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="volunteer-hours">Сколько часов в неделю готовы уделять?</label>
+                                <select id="volunteer-hours" name="hours" required>
+                                    <option value="">Не важно</option>
+                                    <option value="1-3">1-3 часа</option>
+                                    <option value="4-6">4-6 часов</option>
+                                    <option value="7-10">7-10 часов</option>
+                                    <option value="10+">Более 10 часов</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="volunteer-preferred-time">Предпочтительное время</label>
+                                <div class="checkbox-group">
+                                    <label>
+                                        <input type="checkbox" name="preferred_time" value="morning"> Утро (9:00-12:00)
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="preferred_time" value="day"> День (12:00-17:00)
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="preferred_time" value="evening"> Вечер (17:00-21:00)
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="form-submit-btn">Стать волонтером</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Футер -->
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-contacts">
+                    <h3>Свяжитесь с нами</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-label">Телефон:</span>
+                            <a href="tel:+79851389567" class="contact-value">+7 (985) 138 95 67</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">WhatsApp:</span>
+                            <a href="https://wa.me/79851389567" target="_blank" class="contact-value">+7 (985) 138 95 67</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Email:</span>
+                            <a href="mailto:234797@edu.fa.ru" class="contact-value">234797@edu.fa.ru</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Адрес:</span>
+                            <span class="contact-value">г. Москва, Кронштадтский б-р, 37Б</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Режим работы:</span>
+                            <span class="contact-value">10:00 - 18:00</span>
+                        </div>
+                    </div>
+                    <a href="#visit" class="footer-button">Хотите приехать?</a>
+                </div>
+                
+                <div class="footer-map">
+                    <div class="map-container">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=Колледж+Информатики+и+Программирования,+Кронштадтский+б-р,+37Б,+стр.3,+Москва,+125499&z=15&output=embed"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="js/filter.js"></script>
+    <script src="js/forms.js"></script>
+    <script src="js/theme-switcher.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

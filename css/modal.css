@@ -1,0 +1,211 @@
+/* Стили для модального окна изображений */
+.image-modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.95);
+    overflow: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    cursor: pointer;
+}
+
+.image-modal.show {
+    display: block;
+    opacity: 1;
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 90%;
+    max-height: 85%;
+    object-fit: contain;
+    cursor: default;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.7);
+    border-radius: 4px;
+    background-color: #fff;
+    animation: modalImageZoom 0.3s ease-out;
+}
+
+@keyframes modalImageZoom {
+    from {
+        transform: translate(-50%, -50%) scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+}
+
+.modal-close {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+    color: #ffffff;
+    font-size: 45px;
+    font-weight: 300;
+    cursor: pointer;
+    z-index: 2001;
+    transition: all 0.3s ease;
+    background: rgba(0, 0, 0, 0.6);
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    animation: modalCloseFadeIn 0.3s ease 0.2s both;
+}
+
+@keyframes modalCloseFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-close:hover {
+    color: #ff8c00;
+    transform: scale(1.1) rotate(90deg);
+    background: rgba(0, 0, 0, 0.8);
+    border-color: rgba(255, 140, 0, 0.5);
+}
+
+.modal-caption {
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #ffffff;
+    font-size: 20px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+    animation: modalCaptionFadeIn 0.3s ease 0.1s both;
+}
+
+@keyframes modalCaptionFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Адаптивность для модального окна */
+@media (max-width: 768px) {
+    .modal-content {
+        max-width: 95%;
+        max-height: 75%;
+    }
+    
+    .modal-close {
+        font-size: 40px;
+        top: 20px;
+        right: 25px;
+        width: 50px;
+        height: 50px;
+    }
+    
+    .modal-caption {
+        font-size: 18px;
+        padding: 12px;
+        bottom: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .modal-content {
+        max-width: 98%;
+        max-height: 65%;
+    }
+    
+    .modal-close {
+        font-size: 35px;
+        top: 15px;
+        right: 20px;
+        width: 45px;
+        height: 45px;
+    }
+    
+    .modal-caption {
+        font-size: 16px;
+        padding: 10px;
+        bottom: 15px;
+    }
+}
+
+/* Добавляем курсор-указатель для всех кликабельных изображений */
+.pet-image,
+.logo,
+.about-logo-bottom,
+.story-image img {
+    cursor: zoom-in;
+    transition: transform 0.2s ease;
+}
+
+.pet-image:hover,
+.logo:hover,
+.about-logo-bottom:hover,
+.story-image img:hover {
+    transform: scale(1.03);
+}
+
+/* Стили для темной темы */
+body.dark-theme .modal-close {
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+body.dark-theme .modal-caption {
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.8);
+}
+
+body.dark-theme .modal-content {
+    background-color: #000;
+    border: 1px solid #333;
+}
+
+/* Запрещаем выделение текста при кликах на изображения */
+.pet-image,
+.logo,
+.about-logo-bottom,
+.story-image,
+.story-image img {
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+/* Улучшаем видимость изображений при загрузке */
+.modal-content.loading {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}

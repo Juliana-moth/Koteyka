@@ -1,0 +1,207 @@
+.stories-section {
+    padding: 4rem 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.stories-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 0;
+}
+
+.stories-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+.stories-section .section-title {
+    color: #ffffff;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.stories-section .section-subtitle {
+    color: #ffffff;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.8);
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.stories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.story-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.story-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.story-image {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.story-card:hover .story-image img {
+    transform: scale(1.05);
+}
+
+.story-content {
+    padding: 1.5rem;
+}
+
+.story-title {
+    font-size: 1.4rem;
+    color: #333;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.story-comment {
+    font-style: italic;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    border-left: 3px solid #28a745;
+    padding-left: 1rem;
+}
+
+.story-author {
+    color: #777;
+    font-weight: 500;
+    text-align: right;
+    font-size: 0.9rem;
+}
+
+/* Адаптивность для раздела "Истории" */
+@media (max-width: 991px) {
+    .stories-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .story-image {
+        height: 220px;
+    }
+}
+
+@media (max-width: 768px) {
+    .stories-section {
+        padding: 3rem 0;
+        background-attachment: scroll;
+    }
+    
+    .stories-section .section-title {
+        font-size: 2rem;
+    }
+    
+    .stories-section .section-subtitle {
+        font-size: 1rem;
+    }
+    
+    .stories-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .story-card {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    
+    .story-title {
+        font-size: 1.3rem;
+    }
+    
+    .story-comment {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .stories-section {
+        padding: 2rem 0;
+    }
+    
+    .stories-section .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .stories-section .section-subtitle {
+        font-size: 0.9rem;
+        padding: 0 1rem;
+    }
+    
+    .story-image {
+        height: 200px;
+    }
+    
+    .story-content {
+        padding: 1.2rem;
+    }
+    
+    .story-title {
+        font-size: 1.2rem;
+    }
+    
+    .story-comment {
+        font-size: 0.9rem;
+        padding-left: 0.8rem;
+    }
+    
+    .story-author {
+        font-size: 0.85rem;
+    }
+}
+
+/* Для очень маленьких экранов */
+@media (max-width: 360px) {
+    .story-image {
+        height: 180px;
+    }
+    
+    .story-content {
+        padding: 1rem;
+    }
+    
+    .story-title {
+        font-size: 1.1rem;
+    }
+    
+    .story-comment {
+        font-size: 0.85rem;
+    }
+}
